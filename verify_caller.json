@@ -1,0 +1,28 @@
+{
+  "name": "verify_caller",
+  "description": "Verify that the caller is one of our staff. Call this once you have their employee ID, date of birth and 4-digit PIN.",
+  "method": "POST",
+  "url": "https://YOUR-NGROK-DOMAIN/functions/verify_caller",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "employee_id": {
+        "type": "string",
+        "description": "The employee ID the caller said, digits only"
+      },
+      "date_of_birth": {
+        "type": "string",
+        "description": "The caller's date of birth in YYYY-MM-DD format"
+      },
+      "pin": {
+        "type": "string",
+        "description": "The caller's 4-digit PIN, digits only"
+      }
+    },
+    "required": [
+      "employee_id",
+      "date_of_birth",
+      "pin"
+    ]
+  }
+}
